@@ -1,0 +1,5 @@
+best_model:Logistic Regression
+lr_accuracy:0.8045
+lr_f1:0.6088
+dt_accuracy:0.7783
+dt_f1:0.5884
